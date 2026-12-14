@@ -65,8 +65,10 @@ The following theologians are arranged chronologically by birth year. Some direc
 | **1797–1878** | [Charles Hodge](https://ccel.org/ccel/hodge/theology3/theology3.iii.vi.xii.html) | Baptism is the sign and pledge of forgiveness, not its cause. | **Very strong** |
 | **1834–1892** | [Charles Spurgeon](https://www.grace.org.uk/faith/spurgeon.html) | Baptism is a sign of fellowship with Christ and remission of sins, following repentance and faith. | **Very strong** |
 | **1899–1981** | [Martyn Lloyd-Jones](https://www.mljtrust.org/sermon/baptism/) | Baptism does not cause regeneration; it is a sign and seal of justification and remission. | **Very strong** |
+| **1939–2017** | [R.C. Sproul](https://learn.ligonier.org/qas/what-does-it-mean-that-baptism-is-for-the-forgiveness-of-sins) | Baptism is a sign and seal of forgiveness and cleansing accomplished by Christ; the Spirit works inwardly what baptism portrays outwardly. | **Very strong** |
+| **1939–2025** | [John MacArthur](https://www.gty.org/blogs/print/B160815/does-baptism-save-you) | Baptism does not save or produce forgiveness; in Acts 2:38 it publicly demonstrates genuine repentance and faith as the believer’s first act of obedience. | **Very strong** |
 
-The strongest voices for this interpretation are Zwingli, Owen, Gill, Edwards, Hodge, Spurgeon, and Lloyd-Jones.
+The strongest voices for this interpretation are Zwingli, Owen, Gill, Edwards, Hodge, Spurgeon, Lloyd-Jones, Sproul, and MacArthur.
 
 ## The Holy Spirit’s work during water baptism
 
@@ -83,6 +85,8 @@ The Reformers did not all describe the Spirit’s work in baptism in the same wa
 | **Charles Hodge** | The Spirit applies salvation to the believer, while baptism signifies and confirms justification and remission. | **No.** Baptism is not the cause of regeneration. |
 | **Charles Spurgeon** | The Spirit regenerates the believer through faith; baptism follows as a public confession and sign of that work. | **No.** Water testifies to the Spirit’s work. |
 | **Martyn Lloyd-Jones** | The Spirit regenerates before baptism. Baptism seals and confirms regeneration, union with Christ, and receiving the Spirit. | **No.** A person is baptized because he is regenerated, not in order to become regenerated. |
+| **R.C. Sproul** | The Spirit works inwardly what baptism signifies outwardly: cleansing from sin, union with Christ, and new life. | **No.** The water is the sign and seal; the Spirit accomplishes the inward work. |
+| **John MacArthur** | The Spirit regenerates through repentance and faith in Christ; baptism publicly demonstrates that inward work and begins a life of obedience. | **No.** Baptism does not produce regeneration or forgiveness. |
 
 ### Summary
 
@@ -91,3 +95,8 @@ The Reformers did not all describe the Spirit’s work in baptism in the same wa
 - **Calvin, Owen, Hodge, and Lloyd-Jones:** Baptism is more than an empty symbol—it is a God-appointed sign and seal—but it does not mechanically produce regeneration.
 
 Therefore, according to most of these theologians, the Holy Spirit may strengthen, assure, and confirm a believer during baptism, but water does not force or cause the Spirit’s regenerating work.
+
+## Video references
+
+- **R.C. Sproul:** [YouTube reference](https://www.youtube.com/watch?v=gLRX1WP2wg4)
+- **John MacArthur:** [YouTube reference](https://www.youtube.com/watch?v=SyzC0T78w20)
