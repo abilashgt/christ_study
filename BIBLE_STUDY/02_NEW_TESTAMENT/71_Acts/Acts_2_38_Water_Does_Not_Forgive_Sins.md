@@ -100,3 +100,4 @@ Therefore, according to most of these theologians, the Holy Spirit may strengthe
 
 - **R.C. Sproul:** [YouTube reference](https://www.youtube.com/watch?v=gLRX1WP2wg4)
 - **John MacArthur:** [YouTube reference](https://www.youtube.com/watch?v=SyzC0T78w20)
+- **James White:** [YouTube reference](https://www.youtube.com/watch?v=k7L0BcsyiZ8)
