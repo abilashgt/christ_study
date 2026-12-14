@@ -31,6 +31,22 @@ Acts 2:38 commands baptism as the proper public response of those who repent and
 
 Different Christian traditions interpret baptism’s relationship to forgiveness differently. Therefore, the strongest argument should come from the whole biblical witness rather than from Acts 2:38 alone.
 
+## Different sequences in Acts
+
+The book of Acts records different sequences involving repentance, faith, water baptism, and the Holy Spirit:
+
+| Passage | Sequence shown | Significance |
+|---|---|---|
+| **Acts 2:37–41** | Repentance and baptism are commanded, with the promise of the Holy Spirit. | This is Peter’s Pentecost appeal, not a mechanical formula controlling every later event. |
+| **Acts 8:12–17** | The Samaritans believe and are baptized; they receive the Holy Spirit later when the apostles pray and lay hands on them. | Baptism occurs before the Spirit’s manifested reception. |
+| **Acts 9:17–18** | Saul receives the Holy Spirit through Ananias; afterward he is baptized. | The Spirit’s work is described before water baptism. |
+| **Acts 10:44–48** | Cornelius’s household receives the Holy Spirit while hearing the gospel; afterward they are baptized in water. | The clearest example of the Spirit coming before water baptism. |
+| **Acts 19:1–6** | John’s disciples are instructed about Jesus, baptized in His name, and then receive the Holy Spirit when Paul lays hands on them. | Baptism is followed by the Spirit’s manifested reception. |
+
+### Conclusion from the sequence
+
+Acts does not present water baptism as mechanically controlling when the Holy Spirit regenerates or is given. The Spirit is sovereignly given by God in connection with faith in Christ. Water baptism remains an important command and public identification with Jesus, but the recorded order varies: sometimes baptism precedes the Spirit’s manifested reception, and sometimes the Spirit comes before water baptism.
+
 ## Historical Reformation and post-Reformation interpretations
 
 The following theologians are arranged chronologically by birth year. Some directly commented on Acts 2:38; others expressed their interpretation through their broader theology of baptism.
@@ -51,3 +67,27 @@ The following theologians are arranged chronologically by birth year. Some direc
 | **1899–1981** | [Martyn Lloyd-Jones](https://www.mljtrust.org/sermon/baptism/) | Baptism does not cause regeneration; it is a sign and seal of justification and remission. | **Very strong** |
 
 The strongest voices for this interpretation are Zwingli, Owen, Gill, Edwards, Hodge, Spurgeon, and Lloyd-Jones.
+
+## The Holy Spirit’s work during water baptism
+
+The Reformers did not all describe the Spirit’s work in baptism in the same way.
+
+| Theologian(s) | Belief about the Holy Spirit | Does water itself cause the work? |
+|---|---|---|
+| **Martin Luther** | The Holy Spirit works through baptism when water is joined with God’s Word, producing faith, forgiveness, and new life. | **No.** The power comes from God’s Word and promise, not water alone. |
+| **Philip Melanchthon** | The Spirit is given through baptism according to God’s promise. | **No.** It is God who acts through the sacrament. |
+| **Ulrich Zwingli** | The Spirit regenerates independently of water. Baptism is an outward sign of an inward work already done by God. | **No.** Water has no spiritual power. |
+| **John Calvin and John Owen** | The Spirit uses baptism as a sign and seal to confirm God’s promise, strengthen faith, and assure the believer of union with Christ. | **No.** Baptism does not automatically regenerate. |
+| **Matthew Poole, Matthew Henry, and John Gill** | The Spirit works through repentance and faith in Christ; baptism publicly expresses that work. | **No.** Baptism directs faith to Christ. |
+| **Jonathan Edwards** | The Spirit’s work of repentance and faith is publicly confirmed and sealed in baptism. | **No.** The inward work precedes the outward sign. |
+| **Charles Hodge** | The Spirit applies salvation to the believer, while baptism signifies and confirms justification and remission. | **No.** Baptism is not the cause of regeneration. |
+| **Charles Spurgeon** | The Spirit regenerates the believer through faith; baptism follows as a public confession and sign of that work. | **No.** Water testifies to the Spirit’s work. |
+| **Martyn Lloyd-Jones** | The Spirit regenerates before baptism. Baptism seals and confirms regeneration, union with Christ, and receiving the Spirit. | **No.** A person is baptized because he is regenerated, not in order to become regenerated. |
+
+### Summary
+
+- **Luther and Melanchthon:** The Spirit genuinely works through baptism as a means of grace.
+- **Zwingli and later Baptist voices:** The Spirit’s regenerating work occurs through faith, and baptism is the confirming outward sign.
+- **Calvin, Owen, Hodge, and Lloyd-Jones:** Baptism is more than an empty symbol—it is a God-appointed sign and seal—but it does not mechanically produce regeneration.
+
+Therefore, according to most of these theologians, the Holy Spirit may strengthen, assure, and confirm a believer during baptism, but water does not force or cause the Spirit’s regenerating work.
