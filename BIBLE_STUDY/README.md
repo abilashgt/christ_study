@@ -38,6 +38,11 @@
 ### 2.7 Trinity
 - [efs_vs_non_efs_on_eternal_generation.md](Trinity/efs_vs_non_efs_on_eternal_generation.md)
 
+### 2.8 Covenants and Law
+- [Old Covenant and New Covenant](Covenants_and_Law/old_covenant_vs_new_covenant.md)
+- [Biblical Covenants](Covenants_and_Law/biblical_covenants.md)
+- [Covenants in the Bible](Covenants_and_Law/all_biblical_and_theological_covenants.md)
+
 ## 3. Testament Studies
 
 ### 3.1 Old Testament
